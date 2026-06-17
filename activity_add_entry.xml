@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#F9F9F9"
+    tools:context=".AddEntryActivity"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <EditText
+            android:id="@+id/etEntryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entry Title"
+            android:textSize="20sp"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Content -->
+        <EditText
+            android:id="@+id/etEntryContent"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:hint="Write your thoughts..."
+            android:gravity="top|start"
+            android:inputType="textMultiLine"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Mood -->
+        <EditText
+            android:id="@+id/etEntryMood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mood (e.g. 😀, 😢, 😡)"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="16dp" />
+        <!-- Date & Time (auto-filled) -->
+        <TextView
+            android:id="@+id/tvEntryDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date: "
+            android:textSize="16sp"
+            android:textColor="#555"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Pick Image Button -->
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Attach Image"
+            android:backgroundTint="#E91E63"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Preview selected image -->
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSaveEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Entry"
+            android:backgroundTint="#6C63FF"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+</ScrollView>
